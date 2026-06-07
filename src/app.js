@@ -25,9 +25,13 @@ import healthCheckRouter from "./routes/healthcheck.routes.js";
 
 import authrouter from "./routes/auth.routes.js";
 
+import projectRouter from "./routes/project.routes.js"
+
 app.use("/api/v1/healthcheck",healthCheckRouter);
 
 app.use("/api/v1/auth",authrouter);
+
+app.use("/api/v1/projects",projectRouter);
 
 app.get("/",(req,res)=>{
     res.send("welcome back");
